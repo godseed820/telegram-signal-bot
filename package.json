@@ -1,0 +1,14 @@
+{
+  "name": "telegram-signal-bot",
+  "version": "2.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only BTC, ETH and SOL futures scalping signals for Telegram using 15m bias, 5m setup, 1m trigger and news risk checks.",
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  }
+}
