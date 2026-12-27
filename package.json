@@ -1,0 +1,14 @@
+{
+  "name": "telegram-signal-bot",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only Bybit USDT perpetual BTC/ETH/SOL scalping signals for Telegram using 15m bias, 5m setup, 1m trigger and independent strategy filters.",
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  }
+}
